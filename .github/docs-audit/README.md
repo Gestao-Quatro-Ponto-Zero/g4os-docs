@@ -4,8 +4,9 @@ A revisão usa o desktop público **0.99.558** e o front **0.2.615**, publicado 
 
 ## Evidências
 
-- [Matriz de cobertura](coverage.json) registra commits, páginas, arquivos de imagem, referências, dimensões, hashes, origem e decisão editorial. Inclui as 82 capturas que já existiam, as dez novas, os 20 exemplos visuais e as três imagens incorporadas a `landing.html`.
+- [Matriz de cobertura](coverage.json) registra commits, páginas, arquivos de imagem, referências, dimensões, hashes, origem e decisão editorial. Inclui as 82 capturas que já existiam, as treze novas, os 20 exemplos visuais e as três imagens incorporadas a `landing.html`.
 - [Links para o app](december-deep-links.json) registra os 43 destinos exercitados no Electron. Foram conferidos 23 destinos visíveis e 20 sessões com texto idêntico ao pedido codificado e sem registro de mensagem enviada. Os links de Configurações anunciam Geral ou ensinam a escolher a subpágina correspondente. O de Contexto orienta a selecionar a seção dentro de Empresa.
+- O Navegador abriu uma página local no painel. Um deck fictício abriu no editor nativo com **PowerPoint editável** no menu de exportação. O Histórico de versões de Documentos foi aberto após salvar duas edições.
 - As capturas mostram o produto em macOS, português e tema claro. As novas e renovadas foram examinadas em tela e exportadas sem metadados de captura. Respostas, documentos, organização e itens do catálogo de demonstração usam dados fictícios. Imagens que perderam a referência nas páginas foram preservadas no repositório para manter seus endereços.
 - Os guias de catálogos orientam a consultar opções e permissões no próprio app. O arquivo [gateway-models.json](gateway-models.json) registra a revisão anterior e serve como referência histórica.
 

@@ -23,10 +23,10 @@
     "useCases": 20,
     "deepLinks": 43,
     "illustrations": 20,
-    "guideAssets": 92,
-    "guideAssetsReferenced": 60,
-    "recapturedScreenshots": 40,
-    "newScreenshots": 10,
+    "guideAssets": 95,
+    "guideAssetsReferenced": 63,
+    "recapturedScreenshots": 41,
+    "newScreenshots": 13,
     "embeddedLandingCaptures": 3
   },
   "sourceOfTruth": {
@@ -59,7 +59,7 @@
     },
     {
       "flow": "Automações e Marketplace",
-      "verification": "Agendamento, Vigia, Novo Hook, catálogo, Meus itens e editor abertos no desktop de demonstração. Uma tag fictícia acionou um Log de evento, com execução registrada no histórico."
+      "verification": "Agendamento, Vigia, Novo Hook, catálogo, Meus itens e editor abertos. Uma tag fictícia acionou Log de evento com execução registrada no histórico."
     },
     {
       "flow": "Conexões e modelos",
@@ -68,6 +68,24 @@
     {
       "flow": "Empresa e Configurações",
       "verification": "Subpáginas de Configurações e navegação da empresa fictícia conferidas. Capturas de cobrança anteriores mantidas apenas como exemplos quando indicadas."
+    }
+  ],
+  "followUpChecks": [
+    {
+      "flow": "Navegador",
+      "verified": "abriu uma página local de demonstração na aba Navegador do painel"
+    },
+    {
+      "flow": "Slides",
+      "verified": "deck de demonstração aberto no editor nativo"
+    },
+    {
+      "flow": "Slides",
+      "verified": "menu exibiu PowerPoint editável (.pptx)"
+    },
+    {
+      "flow": "Documentos",
+      "verified": "duas edições salvas e histórico aberto na interface"
     }
   ],
   "publicPages": [
@@ -204,6 +222,7 @@
       "publishedNavigation": true,
       "decision": "atualizada",
       "images": [
+        "/images/guide/slides-exportar.png",
         "/images/guide/slides-studio.png"
       ]
     },
@@ -288,8 +307,10 @@
     {
       "path": "support/browser.mdx",
       "publishedNavigation": true,
-      "decision": "mantida",
-      "images": []
+      "decision": "atualizada",
+      "images": [
+        "/images/guide/navegador-no-painel.png"
+      ]
     },
     {
       "path": "support/cloud-sync.mdx",
@@ -340,7 +361,8 @@
       "decision": "atualizada",
       "images": [
         "/images/guide/documentos-biblioteca.png",
-        "/images/guide/documentos-editor.png"
+        "/images/guide/documentos-editor.png",
+        "/images/guide/documentos-historico.png"
       ]
     },
     {
@@ -528,7 +550,7 @@
     {
       "path": "support/whatsapp-browser.mdx",
       "publishedNavigation": true,
-      "decision": "mantida",
+      "decision": "atualizada",
       "images": []
     },
     {
@@ -1246,6 +1268,21 @@
       "captureDate": "2026-12-03"
     },
     {
+      "path": "images/guide/documentos-historico.png",
+      "pages": [
+        "support/documents.mdx"
+      ],
+      "decision": "nova",
+      "sha256": "4e46d7b5034d6d18b17e4bdecd62d4d845655004e782f24f1711c8fc5bede9ba",
+      "dimensions": [
+        1814,
+        1031
+      ],
+      "reviewDate": "2026-12-03",
+      "provenance": "desktop público, front assinado e dados de demonstração",
+      "captureDate": "2026-12-03"
+    },
+    {
       "path": "images/guide/documentos-melhorar.png",
       "pages": [],
       "decision": "arquivo preservado sem referência MDX",
@@ -1696,6 +1733,21 @@
       "captureDate": "2026-12-03"
     },
     {
+      "path": "images/guide/navegador-no-painel.png",
+      "pages": [
+        "support/browser.mdx"
+      ],
+      "decision": "nova",
+      "sha256": "cde5a8e33fa936045c55729caec4b8ffa1efba332be85f514397fa8e4d7666f4",
+      "dimensions": [
+        1920,
+        1227
+      ],
+      "reviewDate": "2026-12-03",
+      "provenance": "desktop público, front assinado e dados de demonstração",
+      "captureDate": "2026-12-03"
+    },
+    {
       "path": "images/guide/planilha-nativa.png",
       "pages": [
         "product/workbooks.mdx"
@@ -1860,19 +1912,34 @@
       "captureDate": "2026-12-03"
     },
     {
+      "path": "images/guide/slides-exportar.png",
+      "pages": [
+        "product/slides.mdx"
+      ],
+      "decision": "nova",
+      "sha256": "e4c2e22a8dd76c3131d32780960be1a68f85f75dbf79dfbc9328e6b62caab2df",
+      "dimensions": [
+        1124,
+        809
+      ],
+      "reviewDate": "2026-12-03",
+      "provenance": "desktop público, front assinado e dados de demonstração",
+      "captureDate": "2026-12-03"
+    },
+    {
       "path": "images/guide/slides-studio.png",
       "pages": [
         "product/slides.mdx"
       ],
-      "decision": "mantida como exemplo ou referência anterior",
-      "sha256": "0fd334837fe354983d2af0d28d6db2e66b3ef23c2539c59f93b5fcf055096540",
+      "decision": "recapturada",
+      "sha256": "d9b3567980fc08ff9a875255105cbd7c76e17e7f9d4bfe2e73e87930ea8212f0",
       "dimensions": [
-        4718592,
-        4293005296
+        1920,
+        1227
       ],
       "reviewDate": "2026-12-03",
-      "provenance": "captura da revisão anterior",
-      "captureDate": "2026-09-10"
+      "provenance": "desktop público, front assinado e dados de demonstração",
+      "captureDate": "2026-12-03"
     },
     {
       "path": "images/guide/vigia-criar.png",
