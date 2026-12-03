@@ -44,7 +44,8 @@ Os links de casos de uso usam `g4os://action/new-chat?input=…` para abrir um p
 
 ## Marca
 
-Os ativos de marca seguem os exports do repositório principal:
+O cabeçalho, os favicons e a landing usam o símbolo do G4 OS de `packages/ui/src/g4os-symbol.ts` no repositório do aplicativo. As variantes claro e escuro seguem as cores de `apps/web/src/appearance/styles.css`.
 
-- `favicon.svg`: `apps/viewer/public/favicon.svg`.
-- `logo/light.png` e `logo/dark.png`: `apps/electron/resources/g4os-logos/`.
+- `logo/light.png` e `logo/dark.png` usam o degradê da marca com fundo transparente.
+- `favicon.svg` e `favicon-dark.svg` usam a versão sólida do símbolo, como na barra lateral do aplicativo.
+- `landing.html` incorpora os ativos da variante clara para funcionar como página independente.

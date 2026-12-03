@@ -7,7 +7,10 @@
     "light": "#B9915B",
     "dark": "#D1BEA4"
   },
-  "favicon": "/favicon.svg",
+  "favicon": {
+    "light": "/favicon.svg",
+    "dark": "/favicon-dark.svg"
+  },
   "logo": {
     "light": "/logo/light.png",
     "dark": "/logo/dark.png"
