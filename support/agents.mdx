@@ -1,62 +1,25 @@
 ---
-title: "Agentes personalizados"
-description: "Crie especialistas e chame-os dentro das suas sessões."
+title: "Galts, subagentes e agentes gerenciados"
+description: "Escolha o recurso certo quando uma tarefa pede um especialista."
 ---
 
-Em **Ferramentas > Agentes**, você encontra agentes do workspace e capacidades gerenciadas disponíveis para sua conta. Um agente personalizado guarda uma função, instruções e configurações para ser chamado como especialista em uma conversa.
+O G4 OS oferece recursos diferentes para delegar, reutilizar instruções ou trabalhar com mídia.
 
-## Criar um especialista
+| Preciso de… | Use |
+| --- | --- |
+| Um especialista que eu possa configurar e voltar a chamar | [Galts](/support/galts) |
+| Dividir um pedido grande em partes durante a conversa | Subagentes na sessão, quando a IA puder delegar |
+| Repetir um método, como revisar textos no tom da equipe | [Skills](/support/skills) |
+| Acessar uma capacidade de mídia do catálogo | [Agentes gerenciados](/product/connections/managed-agents) |
 
-1. Abra **Ferramentas > Agentes** e clique em **Novo agente**.
-2. Defina nome, descrição e **Slug de menção**: o identificador curto usado para encontrá-lo com **@**.
-3. Escolha o modelo e revise modo de permissão e acesso a fontes.
-4. Escreva instruções que deixem claro o trabalho do especialista.
-5. Clique em **Criar agente**.
+## Delegar dentro de uma sessão
 
-<Frame caption="Formulário inicial de criação de um especialista.">
-  <img src="/images/guide/agente-personalizado.png" alt="Novo agente personalizado com campos de nome, descrição e configurações de execução" />
-</Frame>
+Descreva quais partes podem ser tratadas separadamente e como quer receber a síntese. Por exemplo:
 
-O identificador de menção fica fixo depois da criação. Escolha um nome curto e reconhecível.
+> Revise este material em duas frentes: clareza para o público e coerência dos números. Reúna as divergências na resposta final e indique quais dados você não conseguiu conferir.
 
-## Chamar na sessão
+Se a IA usar subagentes, acompanhe as etapas na conversa e revise a síntese ao final. O acesso às fontes e a possibilidade de delegar dependem da sessão e do recurso escolhido.
 
-Digite **@**, selecione o agente e explique o que ele deve avaliar:
+## Organizar especialistas que você usa sempre
 
-> “Revise este comunicado para a equipe. Preserve os fatos e a data de entrega; destaque qualquer trecho que deixe o próximo passo ambíguo.”
-
-A solicitação continua na sessão principal, que recebe o resultado do especialista. Você pode pedir outro ajuste no mesmo histórico.
-
-## Instruções prontas para um revisor de comunicação
-
-No campo de instruções, adapte este exemplo ao trabalho da equipe:
-
-> Você revisa textos de trabalho para torná-los claros e fáceis de agir. Use somente o texto e o contexto fornecidos. Primeiro identifique público, objetivo e próximo passo esperado. Preserve nomes, datas, números, compromissos e decisões. Marque informações ausentes em vez de inventá-las. Entregue uma versão revisada, três notas sobre as mudanças relevantes e perguntas que ainda precisam de resposta. Use português brasileiro e frases diretas. Não envie mensagens nem altere documentos em sistemas externos.
-
-Use **Revisor de comunicação** como nome e uma descrição curta, como “Revisa clareza, tom e próximos passos em comunicados”. Para começar, configure o acesso sem fontes se o especialista só precisa do texto fornecido. Confira o modelo no [catálogo do Gateway](/product/connections/ai-gateway).
-
-## Fazer um teste pequeno
-
-Chame o agente com **@** e forneça este texto fictício:
-
-> Pessoal, precisamos alinhar as pendências o quanto antes. A revisão do relatório vai acontecer na sexta-feira. Pessoa A precisa confirmar os dados antes disso.
-
-Peça uma revisão que preserve a sexta-feira e não invente um horário limite. Uma boa resposta deixa a ação de Pessoa A explícita e pergunta qual é o prazo para a confirmação. Se o agente acrescentar um horário ou mudar o compromisso, ajuste as instruções e repita o teste.
-
-O especialista fica salvo no workspace e pode ser chamado em outras sessões. Os materiais de um cliente ou de uma entrega específica devem ser fornecidos na conversa correspondente; não precisam virar instruções permanentes do agente.
-
-## Escolher fontes e autonomia
-
-O agente pode herdar as fontes da sessão, usar uma lista fixa ou trabalhar sem fontes. Um revisor de texto pode trabalhar apenas com o conteúdo enviado; um analista pode precisar de uma conexão específica.
-
-O modo de permissão também pode herdar a configuração da sessão. Essas escolhas não substituem a autenticação das conexões nem as regras de acesso da empresa.
-
-<Note>
-  Agentes personalizados usam o **G4 Managed AI Gateway**, mesmo quando a conversa principal usa outra conexão de IA. Disponibilidade de modelos e consumo seguem as regras da conta gerenciada. Veja [Uso e créditos](/support/usage).
-</Note>
-
-## Agentes gerenciados
-
-Recursos gerenciados podem oferecer capacidades como geração de imagens ou análise de documentos. Eles aparecem conforme o catálogo da conta e são diferentes dos especialistas que você cria.
-
-Abra o detalhe do recurso em **Ferramentas > Agentes** para conferir a descrição e a disponibilidade. Veja [Agentes gerenciados](/product/connections/managed-agents).
+Em **Galts**, crie um especialista com uma função, instruções e as conexões de que ele precisa. Faça primeiro uma consulta com dados de demonstração. O guia de [Galts](/support/galts) mostra como iniciar e reencontrar essa conversa.
