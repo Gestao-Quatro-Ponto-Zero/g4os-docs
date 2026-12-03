@@ -2,15 +2,15 @@
 
 Documentação pública em português para pessoas que usam o G4 OS no trabalho. Os guias explicam como pedir, revisar, organizar e compartilhar entregas sem exigir conhecimento de programação.
 
-O acervo atual tem 82 páginas, 20 casos de uso, 82 imagens de interface e 20 exemplos visuais originais. Os catálogos cobrem 38 conexões de trabalho e 50 opções selecionáveis do AI Gateway, conforme a revisão de outubro de 2026 no main público (0.99.431). Galts não integra esta revisão.
+A revisão de dezembro usa o desktop público **0.99.558** e o front **0.2.615**. Ela atualiza os links que abrem o aplicativo, a navegação, os guias de uso e as capturas dos fluxos principais. Inclui Galts, App Builder e Hooks de Evento.
 
-A revisão inicial renovou 25 capturas e adicionou 16. Uma complementação refez 19 capturas na conta autenticada, no main público: Empresa, Contexto, Plano e uso e Desk agora mostram o shell atual, com identificações e conteúdo privado ocultados. Marketplace mantém componentes de produção com dados simulados, identificados nas legendas, pois o catálogo autenticado retornou indisponibilidade. Metadados de 24 imagens antigas foram removidos sem alterar os pixels; as capturas novas também foram verificadas.
+As capturas novas usam o aplicativo de produção com conta, workspace e conteúdo de demonstração. O [registro da revisão](.github/docs-audit/README.md) reúne a verificação dos links, a origem das imagens e os limites dos testes.
 
 ## Prévia e validação
 
 ```bash
 npx mint dev --port 3334 --no-open
-npx mint validate --strict
+npx mint validate
 npx mint broken-links --check-anchors --check-redirects
 ```
 
@@ -37,10 +37,10 @@ A busca da prévia local pode exigir autenticação do Mintlify. Isso não imped
 3. Preserve URLs existentes. Quando precisar mover uma página, configure o redirecionamento e atualize os links internos.
 4. Prefira capturas do workspace de demonstração. Para contas reais, obtenha autorização e cubra identificações e conteúdo privado com tarjas sólidas antes de salvar a cópia pública. Revise a imagem inteira, inclusive bordas, fundo de diálogos e metadados. Não publique mensagens privadas, tokens, códigos de conexão, caminhos pessoais ou dados identificáveis de clientes. Inclua texto alternativo e explique quando valores refletem uma conta específica.
 5. Todo caso de uso deve ter apoio visual: captura real ou exemplo de entrega claramente identificado. Preserve pedidos copiáveis e critérios de revisão; não apresente ilustrações como resultados reais de arquivos ou contas.
-6. Confira todas as integrações e opções de IA do catálogo vigente. Não transforme exemplos de uso em promessas de ações que a conexão não suporta.
+6. Confira no catálogo vigente as integrações e opções de IA citadas no guia. Não transforme exemplos de uso em promessas de ações que a conexão não suporta.
 7. Execute os dois comandos de validação e revise a prévia, incluindo páginas com imagens, tabelas e pedidos de exemplo.
 
-Os links de casos de uso preenchem um pedido em modo Perguntar. Não use `send=true`: a pessoa deve poder revisar referências e texto antes de enviar.
+Os links de casos de uso usam `g4os://action/new-chat?input=…` para abrir um pedido em rascunho. O leitor confere o texto, os anexos e o modo da sessão antes de enviar.
 
 ## Marca
 

@@ -95,6 +95,7 @@
                   "support/tools",
                   "product/agents",
                   "support/agents",
+                  "support/galts",
                   "support/skills",
                   "support/workflows",
                   "support/marketplace",

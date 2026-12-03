@@ -1,0 +1,260 @@
+{
+  "reviewDate": "2026-12-03",
+  "baseline": {
+    "desktop": {
+      "version": "0.99.558",
+      "commit": "973802a8c3ec7c9e10b67ca994e61dbd4f7c1632"
+    },
+    "frontBundle": {
+      "version": "0.2.615",
+      "signatureVerified": true,
+      "sha256Verified": true
+    },
+    "web": {
+      "tag": "web/v1.42.1",
+      "commit": "20a0d896548f3a25e4388f5434b38cedd72d5a10"
+    },
+    "docsBaseCommit": "f318e1d",
+    "stagingCompared": "1c7802af0859b2ee02ea60531b53e810264b61cb"
+  },
+  "checks": [
+    {
+      "file": "product/connections/managed-agents.mdx",
+      "route": "sources",
+      "verification": "tela esperada visível",
+      "title": "Conexões"
+    },
+    {
+      "file": "support/ai.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/app-settings.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/appearance.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/automation.mdx",
+      "route": "automations/new-schedule",
+      "verification": "tela esperada visível",
+      "title": "Novo agendamento"
+    },
+    {
+      "file": "support/automation.mdx",
+      "route": "automations/vigia-new",
+      "verification": "tela esperada visível",
+      "title": "Nova vigia"
+    },
+    {
+      "file": "support/cloud-sync.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/context.mdx",
+      "route": "company",
+      "verification": "tela esperada visível",
+      "title": "Empresa > Contexto"
+    },
+    {
+      "file": "support/dashboards.mdx",
+      "route": "documents",
+      "verification": "tela esperada visível",
+      "title": "Documentos e sites"
+    },
+    {
+      "file": "support/documents.mdx",
+      "route": "documents",
+      "verification": "tela esperada visível",
+      "title": "Documentos e sites"
+    },
+    {
+      "file": "support/empresa.mdx",
+      "route": "company",
+      "verification": "tela esperada visível",
+      "title": "Empresa"
+    },
+    {
+      "file": "support/index.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/input.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/labels.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/marketplace.mdx",
+      "route": "marketplace",
+      "verification": "tela esperada visível",
+      "title": "Skills > Marketplace"
+    },
+    {
+      "file": "support/marketplace.mdx",
+      "route": "marketplace/%3Amine",
+      "verification": "tela esperada visível",
+      "title": "Meus itens"
+    },
+    {
+      "file": "support/preferences.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/projects.mdx",
+      "route": "projects",
+      "verification": "tela esperada visível",
+      "title": "Projetos"
+    },
+    {
+      "file": "support/repair-mode.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/shared-brain.mdx",
+      "route": "brain",
+      "verification": "tela esperada visível",
+      "title": "Shared Brain"
+    },
+    {
+      "file": "support/shortcuts.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/usage.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "support/workspace.mdx",
+      "route": "settings",
+      "verification": "tela esperada visível",
+      "title": "Geral"
+    },
+    {
+      "file": "use-cases/clientes/preparar-reuniao-cliente.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/conteudo/planejar-campanha.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/design/design-slides.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/financeiro/conferir-recebimentos.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/financeiro/organizar-contas-a-pagar.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/gestao/comparar-fornecedores.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/gestao/preparar-1a1.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/gestao/resumo-semanal.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/marketing-vendas/churn-retencao.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/marketing-vendas/cohort-receita.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/marketing-vendas/funil-marketing.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/marketing-vendas/performance-comercial.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/operacoes/apqc-otimizacao-processos.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/operacoes/criar-treinamento.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/rotina/acompanhamento.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/rotina/documentos.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/rotina/email.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/rotina/pesquisa.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/rotina/reunioes.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    },
+    {
+      "file": "use-cases/seguranca/seguranca-lovable.mdx",
+      "route": "action/new-chat",
+      "verification": "rascunho idêntico, sem registro de mensagem"
+    }
+  ]
+}
